@@ -1,0 +1,26 @@
+[2026-05-30T08:16:27.730788] INFO  - Starting validation for claim TEST-1
+[2026-05-30T08:16:27.730900] INFO  - Checking completeness
+[2026-05-30T08:16:27.731005] ERROR - Completeness check failed: Provider NPI is required but was not supplied. Add a valid 10‑digit NPI.
+[2026-05-30T08:17:02.557009] INFO  - Starting validation for claim TEST-1
+[2026-05-30T08:17:02.557419] INFO  - Checking completeness
+[2026-05-30T08:17:02.557583] ERROR - Completeness check failed: Provider NPI is required but was not supplied. Add a valid 10‑digit NPI.
+[2026-05-30T08:17:14.659154] INFO  - Starting validation for claim TEST-1
+[2026-05-30T08:17:14.659294] INFO  - Checking completeness
+[2026-05-30T08:17:14.659453] ERROR - Completeness check failed: Provider NPI is required but was not supplied. Add a valid 10‑digit NPI.
+[2026-05-30T08:21:18.544632] INFO  - Starting validation for claim TEST-1
+[2026-05-30T08:21:18.544852] INFO  - Checking completeness
+[2026-05-30T08:21:18.545006] ERROR - Completeness check failed: Provider NPI is required but was not supplied. Add a valid 10‑digit NPI.
+[2026-05-30T08:23:08.451419] INFO  - Starting validation for claim TEST-1
+[2026-05-30T08:23:08.451534] INFO  - Checking completeness
+[2026-05-30T08:23:08.451762] ERROR - Completeness check failed: Provider NPI is required but was not supplied. Add a valid 10‑digit NPI.
+[2026-05-30T08:23:46.975653] INFO  - Starting validation for claim TEST-1
+[2026-05-30T08:23:46.975904] INFO  - Checking completeness
+[2026-05-30T08:23:46.976126] ERROR - Completeness check failed: Provider NPI is required but was not supplied. Add a valid 10‑digit NPI.
+[2026-05-30T08:33:52.597722] INFO  - Starting validation for claim TEST-1
+[2026-05-30T08:33:52.597992] INFO  - Checking completeness
+[2026-05-30T08:33:52.598103] ERROR - Completeness check failed: Provider NPI is required but was not supplied. Add a valid 10‑digit NPI.
+[2026-05-30T08:46:34.729343] INFO  - Starting validation for claim TEST-1
+[2026-05-30T08:49:48.307274] INFO  - Starting validation for claim TEST-1
+[2026-05-30T08:51:22.526308] INFO  - Starting validation for claim TEST-1
+[2026-05-30T08:51:40.077831] INFO  - Starting validation for claim TEST-1
+[2026-05-30T08:58:08.731199] INFO  - Starting validation for claim TEST-1

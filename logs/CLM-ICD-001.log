@@ -1,0 +1,11 @@
+[2026-05-30T07:40:45.805941] INFO  - Starting validation for claim CLM-ICD-001
+[2026-05-30T07:40:45.806335] INFO  - Checking completeness
+[2026-05-30T07:40:45.806547] INFO  - Completeness check passed
+[2026-05-30T07:40:45.806672] INFO  - Checking CPT/ICD compatibility
+[2026-05-30T07:40:45.809050] ERROR - CPT/ICD mismatch for CPT 99213
+[2026-05-30T07:40:45.809270] ERROR - CPT/ICD compatibility failed: CPT 99213 requires diagnosis M54.5 (back pain)
+[2026-05-30T07:47:58.687527] INFO  - Starting validation for claim CLM-ICD-001
+[2026-05-30T07:47:58.687799] INFO  - Checking completeness
+[2026-05-30T07:47:58.687887] INFO  - Completeness check passed
+[2026-05-30T07:47:58.687949] INFO  - Checking CPT/ICD compatibility
+[2026-05-30T07:47:58.689256] ERROR - CPT/ICD compatibility failed: CPT 99213 requires one of the following ICD‑10 codes: [M54.5]. Supplied diagnoses: [J10.1]

@@ -1,0 +1,32 @@
+[2026-05-30T07:40:45.809371] INFO  - Starting validation for claim CLM-POS-001
+[2026-05-30T07:40:45.809554] INFO  - Checking completeness
+[2026-05-30T07:40:45.809699] INFO  - Completeness check passed
+[2026-05-30T07:40:45.809895] INFO  - Checking CPT/ICD compatibility
+[2026-05-30T07:40:45.812673] INFO  - CPT/ICD compatibility passed
+[2026-05-30T07:40:45.812919] INFO  - Checking place of service rules
+[2026-05-30T07:40:45.814902] INFO  - POS rules passed
+[2026-05-30T07:40:45.815107] INFO  - Checking provider type rules
+[2026-05-30T07:40:45.816778] INFO  - Provider rules passed
+[2026-05-30T07:40:45.816903] INFO  - Checking mutually exclusive CPT rules
+[2026-05-30T07:40:45.819372] INFO  - Mutually exclusive CPT rules passed
+[2026-05-30T07:40:45.819713] INFO  - Checking bundled CPT rules
+[2026-05-30T07:40:45.821787] INFO  - Bundled CPT rules passed
+[2026-05-30T07:40:45.821934] INFO  - Checking modifier recommendations
+[2026-05-30T07:40:45.824114] INFO  - No modifier recommendations
+[2026-05-30T07:40:45.824547] INFO  - Claim CLM-POS-001 passed all validation rules
+[2026-05-30T07:47:58.696761] INFO  - Starting validation for claim CLM-POS-001
+[2026-05-30T07:47:58.696933] INFO  - Checking completeness
+[2026-05-30T07:47:58.696987] INFO  - Completeness check passed
+[2026-05-30T07:47:58.697040] INFO  - Checking CPT/ICD compatibility
+[2026-05-30T07:47:58.697992] INFO  - CPT/ICD compatibility passed
+[2026-05-30T07:47:58.698052] INFO  - Checking place of service rules
+[2026-05-30T07:47:58.698998] INFO  - POS rules passed
+[2026-05-30T07:47:58.699061] INFO  - Checking provider type rules
+[2026-05-30T07:47:58.700309] INFO  - Provider rules passed
+[2026-05-30T07:47:58.700485] INFO  - Checking mutually exclusive CPT rules
+[2026-05-30T07:47:58.701403] INFO  - Mutually exclusive CPT rules passed
+[2026-05-30T07:47:58.701465] INFO  - Checking bundled CPT rules
+[2026-05-30T07:47:58.702417] INFO  - Bundled CPT rules passed
+[2026-05-30T07:47:58.702490] INFO  - Checking modifier recommendations
+[2026-05-30T07:47:58.703576] INFO  - No modifier recommendations
+[2026-05-30T07:47:58.703695] INFO  - Claim CLM-POS-001 passed all validation rules

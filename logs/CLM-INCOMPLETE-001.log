@@ -1,0 +1,7 @@
+[2026-05-30T07:40:45.864843] INFO  - Starting validation for claim CLM-INCOMPLETE-001
+[2026-05-30T07:40:45.865017] INFO  - Checking completeness
+[2026-05-30T07:40:45.865181] ERROR - Missing provider NPI
+[2026-05-30T07:40:45.865410] ERROR - Completeness check failed: Missing provider NPI
+[2026-05-30T07:47:58.656089] INFO  - Starting validation for claim CLM-INCOMPLETE-001
+[2026-05-30T07:47:58.656391] INFO  - Checking completeness
+[2026-05-30T07:47:58.656512] ERROR - Completeness check failed: Provider NPI is required but was not supplied. Add a valid 10‑digit NPI.

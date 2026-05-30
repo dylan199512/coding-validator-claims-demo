@@ -1,0 +1,45 @@
+[2026-05-30T08:16:27.728126] INFO  - Starting validation for claim TEST-3
+[2026-05-30T08:16:27.728445] INFO  - Checking completeness
+[2026-05-30T08:16:27.728642] INFO  - Completeness check passed
+[2026-05-30T08:16:27.728770] INFO  - Checking CPT/ICD compatibility
+[2026-05-30T08:17:02.554391] INFO  - Starting validation for claim TEST-3
+[2026-05-30T08:17:02.554651] INFO  - Checking completeness
+[2026-05-30T08:17:02.554726] INFO  - Completeness check passed
+[2026-05-30T08:17:02.554781] INFO  - Checking CPT/ICD compatibility
+[2026-05-30T08:17:14.656471] INFO  - Starting validation for claim TEST-3
+[2026-05-30T08:17:14.656636] INFO  - Checking completeness
+[2026-05-30T08:17:14.656791] INFO  - Completeness check passed
+[2026-05-30T08:17:14.656978] INFO  - Checking CPT/ICD compatibility
+[2026-05-30T08:21:18.542168] INFO  - Starting validation for claim TEST-3
+[2026-05-30T08:21:18.542426] INFO  - Checking completeness
+[2026-05-30T08:21:18.542487] INFO  - Completeness check passed
+[2026-05-30T08:21:18.542538] INFO  - Checking CPT/ICD compatibility
+[2026-05-30T08:23:08.449205] INFO  - Starting validation for claim TEST-3
+[2026-05-30T08:23:08.449295] INFO  - Checking completeness
+[2026-05-30T08:23:08.449354] INFO  - Completeness check passed
+[2026-05-30T08:23:08.449405] INFO  - Checking CPT/ICD compatibility
+[2026-05-30T08:23:46.972629] INFO  - Starting validation for claim TEST-3
+[2026-05-30T08:23:46.972814] INFO  - Checking completeness
+[2026-05-30T08:23:46.972974] INFO  - Completeness check passed
+[2026-05-30T08:23:46.973073] INFO  - Checking CPT/ICD compatibility
+[2026-05-30T08:33:52.476816] INFO  - Starting validation for claim TEST-3
+[2026-05-30T08:33:52.478135] INFO  - Checking completeness
+[2026-05-30T08:33:52.478227] INFO  - Completeness check passed
+[2026-05-30T08:33:52.478456] INFO  - Checking CPT/ICD compatibility
+[2026-05-30T08:33:52.549543] INFO  - CPT/ICD compatibility passed
+[2026-05-30T08:33:52.549714] INFO  - Checking place of service rules
+[2026-05-30T08:33:52.551767] INFO  - POS rules passed
+[2026-05-30T08:33:52.551836] INFO  - Checking provider type rules
+[2026-05-30T08:33:52.553703] INFO  - Provider rules passed
+[2026-05-30T08:33:52.553768] INFO  - Checking mutually exclusive CPT rules
+[2026-05-30T08:33:52.555719] INFO  - Mutually exclusive CPT rules passed
+[2026-05-30T08:33:52.555815] INFO  - Checking bundled CPT rules
+[2026-05-30T08:33:52.557716] INFO  - Bundled CPT rules passed
+[2026-05-30T08:33:52.557810] INFO  - Checking modifier recommendations
+[2026-05-30T08:33:52.559907] INFO  - No modifier recommendations
+[2026-05-30T08:33:52.560043] INFO  - Claim TEST-3 passed all validation rules
+[2026-05-30T08:46:34.609151] INFO  - Starting validation for claim TEST-3
+[2026-05-30T08:49:48.215514] INFO  - Starting validation for claim TEST-3
+[2026-05-30T08:51:22.405175] INFO  - Starting validation for claim TEST-3
+[2026-05-30T08:51:39.957489] INFO  - Starting validation for claim TEST-3
+[2026-05-30T08:58:08.613008] INFO  - Starting validation for claim TEST-3

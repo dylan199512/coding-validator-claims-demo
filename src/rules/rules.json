@@ -1,0 +1,52 @@
+{
+  "cptIcdRules": [
+    {
+      "cpt": "99214",
+      "allowedIcds": ["M54.5", "R51.9"]
+    },
+    {
+      "cpt": "99213",
+      "allowedIcds": ["M54.5"]
+    }
+  ],
+
+  "placeOfServiceRules": [
+    {
+      "cpt": "99214",
+      "allowedPos": ["11", "22"]
+    },
+    {
+      "cpt": "93000",
+      "allowedPos": ["22"]
+    }
+  ],
+
+  "providerRules": [
+    {
+      "cpt": "99214",
+      "allowedProviderTypes": ["MD", "DO", "NP", "PA"]
+    }
+  ],
+
+  "mutuallyExclusiveRules": [
+    {
+      "cptA": "11055",
+      "cptB": "11056"
+    }
+  ],
+
+  "bundledRules": [
+    {
+      "primary": "11730",
+      "bundled": ["11732"]
+    }
+  ],
+
+  "modifierRules": [
+    {
+      "cpt": "97110",
+      "threshold": 2,
+      "modifier": "59"
+    }
+  ]
+}

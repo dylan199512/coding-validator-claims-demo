@@ -1,0 +1,26 @@
+[2026-05-30T08:16:27.732876] INFO  - Starting validation for claim TEST-2
+[2026-05-30T08:16:27.733208] INFO  - Checking completeness
+[2026-05-30T08:16:27.733283] ERROR - Completeness check failed: At least one CPT/HCPCS procedure code is required on the claim.
+[2026-05-30T08:17:02.559429] INFO  - Starting validation for claim TEST-2
+[2026-05-30T08:17:02.559817] INFO  - Checking completeness
+[2026-05-30T08:17:02.559934] ERROR - Completeness check failed: At least one CPT/HCPCS procedure code is required on the claim.
+[2026-05-30T08:17:14.660738] INFO  - Starting validation for claim TEST-2
+[2026-05-30T08:17:14.660841] INFO  - Checking completeness
+[2026-05-30T08:17:14.660910] ERROR - Completeness check failed: At least one CPT/HCPCS procedure code is required on the claim.
+[2026-05-30T08:21:18.546490] INFO  - Starting validation for claim TEST-2
+[2026-05-30T08:21:18.546724] INFO  - Checking completeness
+[2026-05-30T08:21:18.546800] ERROR - Completeness check failed: At least one CPT/HCPCS procedure code is required on the claim.
+[2026-05-30T08:23:08.453164] INFO  - Starting validation for claim TEST-2
+[2026-05-30T08:23:08.453262] INFO  - Checking completeness
+[2026-05-30T08:23:08.453322] ERROR - Completeness check failed: At least one CPT/HCPCS procedure code is required on the claim.
+[2026-05-30T08:23:46.977519] INFO  - Starting validation for claim TEST-2
+[2026-05-30T08:23:46.977660] INFO  - Checking completeness
+[2026-05-30T08:23:46.977728] ERROR - Completeness check failed: At least one CPT/HCPCS procedure code is required on the claim.
+[2026-05-30T08:33:52.598604] INFO  - Starting validation for claim TEST-2
+[2026-05-30T08:33:52.598805] INFO  - Checking completeness
+[2026-05-30T08:33:52.598863] ERROR - Completeness check failed: At least one CPT/HCPCS procedure code is required on the claim.
+[2026-05-30T08:46:34.730114] INFO  - Starting validation for claim TEST-2
+[2026-05-30T08:49:48.309611] INFO  - Starting validation for claim TEST-2
+[2026-05-30T08:51:22.527032] INFO  - Starting validation for claim TEST-2
+[2026-05-30T08:51:40.078517] INFO  - Starting validation for claim TEST-2
+[2026-05-30T08:58:08.732091] INFO  - Starting validation for claim TEST-2

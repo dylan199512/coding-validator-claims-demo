@@ -1,0 +1,32 @@
+[2026-05-30T07:40:45.846325] INFO  - Starting validation for claim CLM-BUNDLE-001
+[2026-05-30T07:40:45.846515] INFO  - Checking completeness
+[2026-05-30T07:40:45.846592] INFO  - Completeness check passed
+[2026-05-30T07:40:45.846646] INFO  - Checking CPT/ICD compatibility
+[2026-05-30T07:40:45.848269] INFO  - CPT/ICD compatibility passed
+[2026-05-30T07:40:45.848528] INFO  - Checking place of service rules
+[2026-05-30T07:40:45.850134] INFO  - POS rules passed
+[2026-05-30T07:40:45.850241] INFO  - Checking provider type rules
+[2026-05-30T07:40:45.851197] INFO  - Provider rules passed
+[2026-05-30T07:40:45.851264] INFO  - Checking mutually exclusive CPT rules
+[2026-05-30T07:40:45.852370] INFO  - Mutually exclusive CPT rules passed
+[2026-05-30T07:40:45.852492] INFO  - Checking bundled CPT rules
+[2026-05-30T07:40:45.853491] INFO  - Bundled CPT rules passed
+[2026-05-30T07:40:45.853571] INFO  - Checking modifier recommendations
+[2026-05-30T07:40:45.854805] INFO  - No modifier recommendations
+[2026-05-30T07:40:45.854995] INFO  - Claim CLM-BUNDLE-001 passed all validation rules
+[2026-05-30T07:47:58.689355] INFO  - Starting validation for claim CLM-BUNDLE-001
+[2026-05-30T07:47:58.689522] INFO  - Checking completeness
+[2026-05-30T07:47:58.689585] INFO  - Completeness check passed
+[2026-05-30T07:47:58.689632] INFO  - Checking CPT/ICD compatibility
+[2026-05-30T07:47:58.690775] INFO  - CPT/ICD compatibility passed
+[2026-05-30T07:47:58.691008] INFO  - Checking place of service rules
+[2026-05-30T07:47:58.692151] INFO  - POS rules passed
+[2026-05-30T07:47:58.692224] INFO  - Checking provider type rules
+[2026-05-30T07:47:58.693222] INFO  - Provider rules passed
+[2026-05-30T07:47:58.693292] INFO  - Checking mutually exclusive CPT rules
+[2026-05-30T07:47:58.694308] INFO  - Mutually exclusive CPT rules passed
+[2026-05-30T07:47:58.694370] INFO  - Checking bundled CPT rules
+[2026-05-30T07:47:58.695294] INFO  - Bundled CPT rules passed
+[2026-05-30T07:47:58.695354] INFO  - Checking modifier recommendations
+[2026-05-30T07:47:58.696458] INFO  - No modifier recommendations
+[2026-05-30T07:47:58.696538] INFO  - Claim CLM-BUNDLE-001 passed all validation rules

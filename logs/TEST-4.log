@@ -1,0 +1,34 @@
+[2026-05-30T08:16:27.729607] INFO  - Starting validation for claim TEST-4
+[2026-05-30T08:16:27.729755] INFO  - Checking completeness
+[2026-05-30T08:16:27.729822] INFO  - Completeness check passed
+[2026-05-30T08:16:27.729891] INFO  - Checking CPT/ICD compatibility
+[2026-05-30T08:17:02.555438] INFO  - Starting validation for claim TEST-4
+[2026-05-30T08:17:02.555664] INFO  - Checking completeness
+[2026-05-30T08:17:02.555731] INFO  - Completeness check passed
+[2026-05-30T08:17:02.555789] INFO  - Checking CPT/ICD compatibility
+[2026-05-30T08:17:14.657940] INFO  - Starting validation for claim TEST-4
+[2026-05-30T08:17:14.658065] INFO  - Checking completeness
+[2026-05-30T08:17:14.658128] INFO  - Completeness check passed
+[2026-05-30T08:17:14.658183] INFO  - Checking CPT/ICD compatibility
+[2026-05-30T08:21:18.543294] INFO  - Starting validation for claim TEST-4
+[2026-05-30T08:21:18.543499] INFO  - Checking completeness
+[2026-05-30T08:21:18.543584] INFO  - Completeness check passed
+[2026-05-30T08:21:18.543647] INFO  - Checking CPT/ICD compatibility
+[2026-05-30T08:23:08.450018] INFO  - Starting validation for claim TEST-4
+[2026-05-30T08:23:08.450091] INFO  - Checking completeness
+[2026-05-30T08:23:08.450197] INFO  - Completeness check passed
+[2026-05-30T08:23:08.450277] INFO  - Checking CPT/ICD compatibility
+[2026-05-30T08:23:46.973968] INFO  - Starting validation for claim TEST-4
+[2026-05-30T08:23:46.974081] INFO  - Checking completeness
+[2026-05-30T08:23:46.974278] INFO  - Completeness check passed
+[2026-05-30T08:23:46.974376] INFO  - Checking CPT/ICD compatibility
+[2026-05-30T08:33:52.565490] INFO  - Starting validation for claim TEST-4
+[2026-05-30T08:33:52.565822] INFO  - Checking completeness
+[2026-05-30T08:33:52.565922] INFO  - Completeness check passed
+[2026-05-30T08:33:52.566054] INFO  - Checking CPT/ICD compatibility
+[2026-05-30T08:33:52.568934] ERROR - CPT/ICD compatibility failed: CPT 99213 requires one of the following ICD‑10 codes: [M54.5]. Supplied diagnoses: [J10.1]
+[2026-05-30T08:46:34.697062] INFO  - Starting validation for claim TEST-4
+[2026-05-30T08:49:48.293347] INFO  - Starting validation for claim TEST-4
+[2026-05-30T08:51:22.494208] INFO  - Starting validation for claim TEST-4
+[2026-05-30T08:51:40.045583] INFO  - Starting validation for claim TEST-4
+[2026-05-30T08:58:08.704964] INFO  - Starting validation for claim TEST-4
